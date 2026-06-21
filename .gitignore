@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Projeto gerado pelo XcodeGen (rode `xcodegen generate` a partir do project.yml)
+DodeApp.xcodeproj/
+
+# Segredos / config local
+*.env
+.env.local
